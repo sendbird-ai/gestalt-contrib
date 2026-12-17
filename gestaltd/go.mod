@@ -8,7 +8,7 @@ require (
 	github.com/blevesearch/bleve/v2 v2.6.0
 	github.com/bufbuild/protocompile v0.14.1
 	github.com/fatedier/frp v0.70.1
-	github.com/go-chi/chi/v5 v5.2.5
+	github.com/go-chi/chi/v5 v5.4.0
 	github.com/go-git/go-billy/v5 v5.9.0
 	github.com/go-git/go-git/v5 v5.19.1
 	github.com/golang-jwt/jwt/v5 v5.3.1
